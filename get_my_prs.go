@@ -446,5 +446,6 @@ func showWeeklyBreakdown(config Config, authoredPRs, reviewedPRs []GitHubIssue) 
 	fmt.Printf("  %sAuthored & Merged:%s %d PRs\n", colorGreen, colorReset, totalAuthored)
 	fmt.Printf("  %sReviewed & Merged:%s %d PRs\n", colorGreen, colorReset, totalReviewed)
 	fmt.Printf("  %sTotal Contribution:%s %d PRs\n", colorGreen, colorReset, totalAuthored+totalReviewed)
-	fmt.Printf("  %sAverage per week:%s %.1f PRs\n", colorGreen, colorReset, float64(totalAuthored+totalReviewed)/float64(len(weeks)))
+	fmt.Printf("  %sAverage authored per week:%s %.1f PRs\n", colorGreen, colorReset, float64(totalAuthored)/float64(len(weeks)))
+	fmt.Printf("  %sAverage reviewed per week:%s %.1f PRs\n", colorGreen, colorReset, float64(totalReviewed)/float64(len(weeks)))
 }
