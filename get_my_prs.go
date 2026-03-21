@@ -8,6 +8,7 @@ import (
 	"net/http"
 	"net/url"
 	"os"
+	"path"
 	"path/filepath"
 	"strings"
 	"time"
@@ -405,7 +406,7 @@ func showWeeklyBreakdown(config Config, authoredPRs, reviewedPRs []GitHubIssue) 
 
 		if authoredCount > 0 {
 			for _, pr := range week.Authored {
-				fmt.Printf("• %s: %s\n", pr.Title, pr.HTMLURL)
+				fmt.Printf("%s #%s %s\n", pr.Title, path.Base(pr.HTMLURL), pr.HTMLURL)
 			}
 		}
 
@@ -429,7 +430,7 @@ func showWeeklyBreakdown(config Config, authoredPRs, reviewedPRs []GitHubIssue) 
 
 		if reviewedCount > 0 {
 			for _, pr := range week.Reviewed {
-				fmt.Printf("• %s: %s\n", pr.Title, pr.HTMLURL)
+				fmt.Printf("%s #%s %s\n", pr.Title, path.Base(pr.HTMLURL), pr.HTMLURL)
 			}
 		}
 
