@@ -32,25 +32,25 @@ The tool requires a GitHub token for authentication. It will check for:
                                                                                                                                                                                                    
 **Show PRs for a different organization:**                                                                                                                                                         
 ```bash                                                                                                                                                                                            
-./get_my_prs --org mycompany                                                                                                                                                                       
+go run get_my_prs.go --org mycompany                                                                                                                                                                       
 ```                                                                                                                                                                                                
                                                                                                                                                                                                    
 **Show PRs since a specific date:**                                                                                                                                                                
 ```bash                                                                                                                                                                                            
-./get_my_prs --since 2026-01-01                                                                                                                                                                    
+go run get_my_prs.go --since 2026-01-01                                                                                                                                                                    
 ```                                                                                                                                                                                                
                                                                                                                                                                                                    
 **Specify your join date:**                                                                                                                                                                        
 ```bash                                                                                                                                                                                            
-./get_my_prs --joined 2026-01-09                                                                                                                                                                   
+go run get_my_prs.go --joined 2026-01-09                                                                                                                                                                   
 ```                                                                                                                                                                                                
                                                                                                                                                                                                    
 **Simple list without weekly breakdown:**                                                                                                                                                          
 ```bash                                                                                                                                                                                            
-./get_my_prs --weekly=false                                                                                                                                                                        
+go run get_my_prs.go --weekly=false                                                                                                                                                                        
 ```                                                                                                                                                                                                
                                                                                                                                                                                                    
 **Limit to 100 PRs per category:**                                                                                                                                                                 
 ```bash                                                                                                                                                                                            
-./get_my_prs --limit 100                                                                                                                                                                           
+go run get_my_prs.go --limit 100                                                                                                                                                                           
 ```
